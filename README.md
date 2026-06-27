@@ -6,7 +6,7 @@ search, category filtering, product details modal, loading/error states,
 pagination, and dark/light theme.
 
 ## Live Demo
-- Live URL:
+- Live URL: https://cemzo-product-catalog-one.vercel.app/
 
 ## GitHub Repository
 - Repository: https://github.com/yashakib-dev/cemzo-product-catalog.git
